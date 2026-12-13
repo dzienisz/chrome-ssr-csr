@@ -510,7 +510,7 @@ function verdictMeaning(renderType) {
     ],
     hybrid: [
       "verdictMeaningHybrid",
-      "The server sent part of the text and JavaScript added the rest in the browser.",
+      "The server sent the main text, and JavaScript takes over or adds some parts in the browser.",
     ],
   }[verdictKind(renderType)];
 

@@ -297,6 +297,6 @@
     "message": "El servidor envió una página casi vacía y JavaScript generó el texto en el navegador. Los rastreadores que no ejecutan JavaScript quizá vean poco contenido."
   },
   "verdictMeaningHybrid": {
-    "message": "El servidor envió parte del texto y JavaScript añadió el resto en el navegador."
+    "message": "El servidor envió el texto principal, y JavaScript toma el control o añade algunas partes en el navegador."
   }
 }

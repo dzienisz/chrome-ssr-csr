@@ -297,6 +297,6 @@
     "message": "Der Server hat eine fast leere Seite gesendet, und JavaScript hat den Text im Browser aufgebaut. Crawler, die kein JavaScript ausführen, sehen möglicherweise nur wenige Inhalte."
   },
   "verdictMeaningHybrid": {
-    "message": "Der Server hat einen Teil des Textes gesendet, und JavaScript hat den Rest im Browser ergänzt."
+    "message": "Der Server hat den Haupttext gesendet, und JavaScript übernimmt im Browser die Verarbeitung oder ergänzt einige Teile."
   }
 }

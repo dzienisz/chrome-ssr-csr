@@ -297,6 +297,6 @@
     "message": "Serwer wysłał niemal pustą stronę, a skrypty JavaScript wygenerowały tekst w przeglądarce. Roboty, które nie uruchamiają JavaScriptu, mogą zobaczyć niewiele treści."
   },
   "verdictMeaningHybrid": {
-    "message": "Serwer wysłał część tekstu, a JavaScript dodał resztę w przeglądarce."
+    "message": "Serwer wysłał główny tekst, a JavaScript przejmuje dalszą obsługę lub dodaje niektóre części w przeglądarce."
   }
 }

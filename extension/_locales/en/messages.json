@@ -856,7 +856,7 @@
     "description": "Plain-language explanation of a client-rendered verdict"
   },
   "verdictMeaningHybrid": {
-    "message": "The server sent part of the text and JavaScript added the rest in the browser.",
+    "message": "The server sent the main text, and JavaScript takes over or adds some parts in the browser.",
     "description": "Plain-language explanation of a hybrid-rendered verdict"
   }
 }

@@ -605,7 +605,7 @@ describe("renderVerdict", () => {
     ],
     [
       "Hybrid/Islands Architecture",
-      "The server sent part of the text and JavaScript added the rest in the browser.",
+      "The server sent the main text, and JavaScript takes over or adds some parts in the browser.",
     ],
   ])("explains %s immediately after the verdict label", (renderType, text) => {
     const node = renderVerdict(result({ renderType }));
