@@ -846,5 +846,17 @@
   "ratePromptDismiss": {
     "message": "Not now",
     "description": "Button dismissing the store-rating prompt"
+  },
+  "verdictMeaningSsr": {
+    "message": "The server sent this page's text ready to read. Visitors and search engines see it before any JavaScript runs.",
+    "description": "Plain-language explanation of a server-rendered verdict"
+  },
+  "verdictMeaningCsr": {
+    "message": "The server sent a mostly empty page and JavaScript built the text in the browser. Crawlers that don't run JavaScript may see little content.",
+    "description": "Plain-language explanation of a client-rendered verdict"
+  },
+  "verdictMeaningHybrid": {
+    "message": "The server sent part of the text and JavaScript added the rest in the browser.",
+    "description": "Plain-language explanation of a hybrid-rendered verdict"
   }
 }

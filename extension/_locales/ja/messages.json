@@ -289,5 +289,14 @@
   },
   "ratePromptDismiss": {
     "message": "今はしない"
+  },
+  "verdictMeaningSsr": {
+    "message": "サーバーはこのページのテキストを、すぐ読める状態で送信しました。訪問者や検索エンジンは、JavaScriptが実行される前にその内容を見ることができます。"
+  },
+  "verdictMeaningCsr": {
+    "message": "サーバーはほぼ空のページを送信し、JavaScriptがブラウザー内でテキストを生成しました。JavaScriptを実行しないクローラーには、ほとんど内容が表示されない場合があります。"
+  },
+  "verdictMeaningHybrid": {
+    "message": "サーバーがテキストの一部を送信し、JavaScriptがブラウザー内で残りを追加しました。"
   }
 }

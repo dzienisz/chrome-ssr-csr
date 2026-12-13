@@ -498,6 +498,25 @@ function verdictKind(renderType) {
   return "unknown";
 }
 
+function verdictMeaning(renderType) {
+  const messages = {
+    ssr: [
+      "verdictMeaningSsr",
+      "The server sent this page's text ready to read. Visitors and search engines see it before any JavaScript runs.",
+    ],
+    csr: [
+      "verdictMeaningCsr",
+      "The server sent a mostly empty page and JavaScript built the text in the browser. Crawlers that don't run JavaScript may see little content.",
+    ],
+    hybrid: [
+      "verdictMeaningHybrid",
+      "The server sent part of the text and JavaScript added the rest in the browser.",
+    ],
+  }[verdictKind(renderType)];
+
+  return messages ? label(messages[0], messages[1]) : "";
+}
+
 /** Three-letter badge text for the toolbar icon and the hero. */
 function verdictBadge(renderType) {
   if (renderType === "Cannot assess") return "?";
@@ -582,12 +601,14 @@ function renderVerdict(result) {
     (result.unassessableReason === "bot-challenge"
       ? "The page appears to be a bot check, not the site."
       : "There is too little visible text to tell how this page was built.");
+  const meaning = assessable ? verdictMeaning(renderType) : "";
 
   const body = el("div", {
     className: "verdict-body",
     children: [
       el("div", { className: "verdict-kind", text: verdictBadge(renderType) }),
       el("div", { className: "verdict-label", text: renderType }),
+      meaning ? el("div", { className: "verdict-meaning", text: meaning }) : null,
       !assessable
         ? el("div", { className: "verdict-reason", text: reason })
         : null,
@@ -1242,6 +1263,7 @@ if (typeof window !== "undefined") {
     ms,
     regionServerPct,
     verdictKind,
+    verdictMeaning,
     verdictBadge,
     confidenceLevelLabel,
     historyConfidenceText,

@@ -289,5 +289,14 @@
   },
   "ratePromptDismiss": {
     "message": "Ahora no"
+  },
+  "verdictMeaningSsr": {
+    "message": "El servidor envió el texto de esta página listo para leer. Los visitantes y los motores de búsqueda lo ven antes de que se ejecute JavaScript."
+  },
+  "verdictMeaningCsr": {
+    "message": "El servidor envió una página casi vacía y JavaScript generó el texto en el navegador. Los rastreadores que no ejecutan JavaScript quizá vean poco contenido."
+  },
+  "verdictMeaningHybrid": {
+    "message": "El servidor envió parte del texto y JavaScript añadió el resto en el navegador."
   }
 }

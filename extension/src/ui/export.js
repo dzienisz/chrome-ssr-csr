@@ -62,6 +62,11 @@ function confidenceLevelName(level) {
   return { high: "High", medium: "Medium", low: "Low" }[level] || "";
 }
 
+function verdictMeaningText(result) {
+  if (result.assessable === false || typeof window === "undefined") return "";
+  return window.SSRReport?.verdictMeaning?.(result.renderType) || "";
+}
+
 /**
  * @param {Object} result
  * @param {{url: string, title: string}} page
@@ -120,6 +125,7 @@ function toMarkdown(result, page, version) {
   const info = result.detailedInfo || {};
   const delivery = info.delivery || {};
   const diff = info.domDiff || {};
+  const meaning = verdictMeaningText(result);
   const lines = [];
 
   lines.push(`# Rendering analysis — ${page.title || page.url}`, "");
@@ -128,6 +134,7 @@ function toMarkdown(result, page, version) {
   lines.push("---", "");
   lines.push("## Verdict", "");
   lines.push(`- **Render type:** ${result.renderType}`);
+  if (meaning) lines.push(`- **Meaning:** ${meaning}`);
   lines.push(`- **Confidence:** ${result.confidence}%`);
   if (result.confidenceLevel && result.confidenceLevelReason) {
     lines.push(
@@ -241,7 +248,9 @@ function toSummary(result, page) {
       : confidenceLevelName(result.confidenceLevel)
         ? ` (${confidenceLevelName(result.confidenceLevel).toLowerCase()} confidence)`
         : ` (${result.confidence}% confidence)`;
-  return `${page.url} → ${result.renderType}${assessment}${origin}${share}`;
+  const meaning = verdictMeaningText(result);
+  const explanation = meaning ? ` — ${meaning}` : "";
+  return `${page.url} → ${result.renderType}${explanation}${assessment}${origin}${share}`;
 }
 
 /**

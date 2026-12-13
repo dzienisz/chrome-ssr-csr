@@ -289,5 +289,14 @@
   },
   "ratePromptDismiss": {
     "message": "Nicht jetzt"
+  },
+  "verdictMeaningSsr": {
+    "message": "Der Server hat den Text dieser Seite direkt lesbar gesendet. Besucher und Suchmaschinen sehen ihn, bevor JavaScript ausgeführt wird."
+  },
+  "verdictMeaningCsr": {
+    "message": "Der Server hat eine fast leere Seite gesendet, und JavaScript hat den Text im Browser aufgebaut. Crawler, die kein JavaScript ausführen, sehen möglicherweise nur wenige Inhalte."
+  },
+  "verdictMeaningHybrid": {
+    "message": "Der Server hat einen Teil des Textes gesendet, und JavaScript hat den Rest im Browser ergänzt."
   }
 }

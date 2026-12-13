@@ -221,6 +221,9 @@ describe("toMarkdown", () => {
 
     expect(markdown).toContain("# Rendering analysis — Docs — Example");
     expect(markdown).toContain("**Render type:** Client-Side Rendered (CSR)");
+    expect(markdown).toContain(
+      "**Meaning:** The server sent a mostly empty page and JavaScript built the text in the browser. Crawlers that don't run JavaScript may see little content.",
+    );
     expect(markdown).toContain("**Rendered where:** Built in the browser");
     expect(markdown).toContain("_(CSR +40)_");
     expect(markdown).toContain("v4.0.0");
@@ -306,11 +309,11 @@ describe("toMarkdown", () => {
 });
 
 describe("toSummary", () => {
-  it("fits the verdict, the origin and the server share on one line", () => {
+  it("fits the verdict meaning, origin and server share on one line", () => {
     const summary = toSummary(result(), PAGE);
 
     expect(summary).toBe(
-      "https://example.com/docs → Client-Side Rendered (CSR) (88% confidence) · Built in the browser · 1% of text from the server",
+      "https://example.com/docs → Client-Side Rendered (CSR) — The server sent a mostly empty page and JavaScript built the text in the browser. Crawlers that don't run JavaScript may see little content. (88% confidence) · Built in the browser · 1% of text from the server",
     );
     expect(summary).not.toContain("\n");
   });
@@ -338,7 +341,7 @@ describe("toSummary", () => {
     });
 
     expect(toSummary(bare, PAGE)).toBe(
-      "https://example.com/docs → Client-Side Rendered (CSR) (88% confidence)",
+      "https://example.com/docs → Client-Side Rendered (CSR) — The server sent a mostly empty page and JavaScript built the text in the browser. Crawlers that don't run JavaScript may see little content. (88% confidence)",
     );
   });
 

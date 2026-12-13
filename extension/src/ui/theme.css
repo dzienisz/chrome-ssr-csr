@@ -282,6 +282,7 @@ a:hover {
   margin-top: 1px;
 }
 
+.verdict-meaning,
 .verdict-origin {
   font-size: 12px;
   color: var(--text-muted);

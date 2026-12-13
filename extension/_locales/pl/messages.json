@@ -289,5 +289,14 @@
   },
   "ratePromptDismiss": {
     "message": "Nie teraz"
+  },
+  "verdictMeaningSsr": {
+    "message": "Serwer wysłał tekst tej strony w postaci gotowej do odczytu. Odwiedzający i wyszukiwarki widzą go, zanim uruchomi się JavaScript."
+  },
+  "verdictMeaningCsr": {
+    "message": "Serwer wysłał niemal pustą stronę, a skrypty JavaScript wygenerowały tekst w przeglądarce. Roboty, które nie uruchamiają JavaScriptu, mogą zobaczyć niewiele treści."
+  },
+  "verdictMeaningHybrid": {
+    "message": "Serwer wysłał część tekstu, a JavaScript dodał resztę w przeglądarce."
   }
 }
