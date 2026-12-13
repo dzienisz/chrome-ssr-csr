@@ -298,5 +298,11 @@
   },
   "verdictMeaningHybrid": {
     "message": "서버가 주요 텍스트를 보냈고, JavaScript가 브라우저에서 이어받아 처리하거나 일부를 추가합니다."
+  },
+  "verdictMeaningLikelySsr": {
+    "message": "대부분의 신호는 서버가 이 페이지의 텍스트를 바로 읽을 수 있는 상태로 보낸 뒤 JavaScript가 이어받았음을 시사합니다."
+  },
+  "verdictMeaningLikelyCsr": {
+    "message": "대부분의 신호는 JavaScript가 브라우저에서 이 페이지 텍스트의 대부분을 만들었음을 시사합니다."
   }
 }

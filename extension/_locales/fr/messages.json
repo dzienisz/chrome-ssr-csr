@@ -298,5 +298,11 @@
   },
   "verdictMeaningHybrid": {
     "message": "Le serveur a envoyé le texte principal, puis JavaScript prend le relais ou ajoute certaines parties dans le navigateur."
+  },
+  "verdictMeaningLikelySsr": {
+    "message": "La plupart des indices suggèrent que le serveur a envoyé le texte de cette page prêt à être lu, puis que JavaScript a pris le relais."
+  },
+  "verdictMeaningLikelyCsr": {
+    "message": "La plupart des indices suggèrent que JavaScript a généré la majeure partie du texte de cette page dans le navigateur."
   }
 }

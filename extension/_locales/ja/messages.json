@@ -298,5 +298,11 @@
   },
   "verdictMeaningHybrid": {
     "message": "サーバーは主なテキストを送り、JavaScriptがブラウザーで処理を引き継ぐか、一部を追加します。"
+  },
+  "verdictMeaningLikelySsr": {
+    "message": "多くのシグナルは、サーバーがこのページのテキストをすぐ読める状態で送り、その後JavaScriptが引き継いだことを示唆しています。"
+  },
+  "verdictMeaningLikelyCsr": {
+    "message": "多くのシグナルは、JavaScriptがこのページのテキストの大部分をブラウザーで生成したことを示唆しています。"
   }
 }

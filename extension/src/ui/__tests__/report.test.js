@@ -607,6 +607,14 @@ describe("renderVerdict", () => {
       "Hybrid/Islands Architecture",
       "The server sent the main text, and JavaScript takes over or adds some parts in the browser.",
     ],
+    [
+      "Likely SSR with Hydration",
+      "Most signals suggest the server sent this page's text ready to read, with JavaScript taking over afterwards.",
+    ],
+    [
+      "Likely CSR/SPA",
+      "Most signals suggest JavaScript built most of this page's text in the browser.",
+    ],
   ])("explains %s immediately after the verdict label", (renderType, text) => {
     const node = renderVerdict(result({ renderType }));
     const label = node.querySelector(".verdict-label");

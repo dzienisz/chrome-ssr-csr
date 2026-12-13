@@ -499,20 +499,32 @@ function verdictKind(renderType) {
 }
 
 function verdictMeaning(renderType) {
-  const messages = {
-    ssr: [
-      "verdictMeaningSsr",
-      "The server sent this page's text ready to read. Visitors and search engines see it before any JavaScript runs.",
-    ],
-    csr: [
-      "verdictMeaningCsr",
-      "The server sent a mostly empty page and JavaScript built the text in the browser. Crawlers that don't run JavaScript may see little content.",
-    ],
-    hybrid: [
-      "verdictMeaningHybrid",
-      "The server sent the main text, and JavaScript takes over or adds some parts in the browser.",
-    ],
-  }[verdictKind(renderType)];
+  const meanings = /^Likely\b/i.test(renderType)
+    ? {
+        ssr: [
+          "verdictMeaningLikelySsr",
+          "Most signals suggest the server sent this page's text ready to read, with JavaScript taking over afterwards.",
+        ],
+        csr: [
+          "verdictMeaningLikelyCsr",
+          "Most signals suggest JavaScript built most of this page's text in the browser.",
+        ],
+      }
+    : {
+        ssr: [
+          "verdictMeaningSsr",
+          "The server sent this page's text ready to read. Visitors and search engines see it before any JavaScript runs.",
+        ],
+        csr: [
+          "verdictMeaningCsr",
+          "The server sent a mostly empty page and JavaScript built the text in the browser. Crawlers that don't run JavaScript may see little content.",
+        ],
+        hybrid: [
+          "verdictMeaningHybrid",
+          "The server sent the main text, and JavaScript takes over or adds some parts in the browser.",
+        ],
+      };
+  const messages = meanings[verdictKind(renderType)];
 
   return messages ? label(messages[0], messages[1]) : "";
 }

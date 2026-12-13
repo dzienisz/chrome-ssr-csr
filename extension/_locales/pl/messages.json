@@ -298,5 +298,11 @@
   },
   "verdictMeaningHybrid": {
     "message": "Serwer wysłał główny tekst, a JavaScript przejmuje dalszą obsługę lub dodaje niektóre części w przeglądarce."
+  },
+  "verdictMeaningLikelySsr": {
+    "message": "Większość sygnałów wskazuje, że serwer wysłał tekst tej strony w postaci gotowej do odczytu, a JavaScript przejął dalszą obsługę."
+  },
+  "verdictMeaningLikelyCsr": {
+    "message": "Większość sygnałów wskazuje, że JavaScript wygenerował większość tekstu tej strony w przeglądarce."
   }
 }

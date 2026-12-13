@@ -298,5 +298,11 @@
   },
   "verdictMeaningHybrid": {
     "message": "El servidor envió el texto principal, y JavaScript toma el control o añade algunas partes en el navegador."
+  },
+  "verdictMeaningLikelySsr": {
+    "message": "La mayoría de las señales sugieren que el servidor envió el texto de esta página listo para leer y que JavaScript tomó el control después."
+  },
+  "verdictMeaningLikelyCsr": {
+    "message": "La mayoría de las señales sugieren que JavaScript generó la mayor parte del texto de esta página en el navegador."
   }
 }

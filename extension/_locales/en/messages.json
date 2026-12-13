@@ -858,5 +858,13 @@
   "verdictMeaningHybrid": {
     "message": "The server sent the main text, and JavaScript takes over or adds some parts in the browser.",
     "description": "Plain-language explanation of a hybrid-rendered verdict"
+  },
+  "verdictMeaningLikelySsr": {
+    "message": "Most signals suggest the server sent this page's text ready to read, with JavaScript taking over afterwards.",
+    "description": "Hedged explanation of a likely server-rendered verdict"
+  },
+  "verdictMeaningLikelyCsr": {
+    "message": "Most signals suggest JavaScript built most of this page's text in the browser.",
+    "description": "Hedged explanation of a likely client-rendered verdict"
   }
 }
