@@ -248,9 +248,7 @@ function toSummary(result, page) {
       : confidenceLevelName(result.confidenceLevel)
         ? ` (${confidenceLevelName(result.confidenceLevel).toLowerCase()} confidence)`
         : ` (${result.confidence}% confidence)`;
-  const meaning = verdictMeaningText(result);
-  const explanation = meaning ? ` — ${meaning}` : "";
-  return `${page.url} → ${result.renderType}${explanation}${assessment}${origin}${share}`;
+  return `${page.url} → ${result.renderType}${assessment}${origin}${share}`;
 }
 
 /**
