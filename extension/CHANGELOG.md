@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [4.6.3] - 2026-12-25
+
+### Changed
+
+- Ask Jev and `npm run audit:jev` pin TypeSafe's `jev-1.16.0` instead of the `jev-latest` alias (which still points to 1.14). On the 22-site audit both versions score 21/22 against ground truth; 1.16 answers more decisively (mean confidence 0.99 vs 0.78) and is TypeSafe's first long-term-support model (supported to at least December 2028).
+
 ## [4.6.2] - 2026-11-14
 
 ### Changed
