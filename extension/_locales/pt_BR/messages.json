@@ -289,5 +289,20 @@
   },
   "ratePromptDismiss": {
     "message": "Agora não"
+  },
+  "verdictMeaningSsr": {
+    "message": "O servidor enviou o texto desta página já pronto para leitura. Visitantes e mecanismos de busca o veem antes que qualquer JavaScript seja executado."
+  },
+  "verdictMeaningCsr": {
+    "message": "O servidor enviou uma página quase vazia, e o JavaScript montou o texto no navegador. Rastreadores que não executam JavaScript podem ver pouco conteúdo."
+  },
+  "verdictMeaningHybrid": {
+    "message": "O servidor enviou o texto principal, e o JavaScript assume o controle ou adiciona algumas partes no navegador."
+  },
+  "verdictMeaningLikelySsr": {
+    "message": "A maioria dos sinais sugere que o servidor enviou o texto desta página pronto para leitura, e que o JavaScript assumiu o controle depois."
+  },
+  "verdictMeaningLikelyCsr": {
+    "message": "A maioria dos sinais sugere que o JavaScript gerou a maior parte do texto desta página no navegador."
   }
 }

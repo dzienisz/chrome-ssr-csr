@@ -289,5 +289,20 @@
   },
   "ratePromptDismiss": {
     "message": "Nicht jetzt"
+  },
+  "verdictMeaningSsr": {
+    "message": "Der Server hat den Text dieser Seite direkt lesbar gesendet. Besucher und Suchmaschinen sehen ihn, bevor JavaScript ausgeführt wird."
+  },
+  "verdictMeaningCsr": {
+    "message": "Der Server hat eine fast leere Seite gesendet, und JavaScript hat den Text im Browser aufgebaut. Crawler, die kein JavaScript ausführen, sehen möglicherweise nur wenige Inhalte."
+  },
+  "verdictMeaningHybrid": {
+    "message": "Der Server hat den Haupttext gesendet, und JavaScript übernimmt im Browser die Verarbeitung oder ergänzt einige Teile."
+  },
+  "verdictMeaningLikelySsr": {
+    "message": "Die meisten Signale sprechen dafür, dass der Server den Text dieser Seite direkt lesbar gesendet hat und JavaScript anschließend die Kontrolle übernimmt."
+  },
+  "verdictMeaningLikelyCsr": {
+    "message": "Die meisten Signale sprechen dafür, dass JavaScript den Großteil des Textes dieser Seite im Browser erstellt hat."
   }
 }

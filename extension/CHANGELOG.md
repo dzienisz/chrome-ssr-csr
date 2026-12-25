@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Verdicts now explain in plain language what the result means.
+
 ## [4.6.3] - 2026-12-25
 
 ### Changed

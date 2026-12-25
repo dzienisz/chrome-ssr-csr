@@ -221,6 +221,9 @@ describe("toMarkdown", () => {
 
     expect(markdown).toContain("# Rendering analysis — Docs — Example");
     expect(markdown).toContain("**Render type:** Client-Side Rendered (CSR)");
+    expect(markdown).toContain(
+      "**Meaning:** The server sent a mostly empty page and JavaScript built the text in the browser. Crawlers that don't run JavaScript may see little content.",
+    );
     expect(markdown).toContain("**Rendered where:** Built in the browser");
     expect(markdown).toContain("_(CSR +40)_");
     expect(markdown).toContain("v4.0.0");

@@ -289,5 +289,20 @@
   },
   "ratePromptDismiss": {
     "message": "Nie teraz"
+  },
+  "verdictMeaningSsr": {
+    "message": "Serwer wysłał tekst tej strony w postaci gotowej do odczytu. Odwiedzający i wyszukiwarki widzą go, zanim uruchomi się JavaScript."
+  },
+  "verdictMeaningCsr": {
+    "message": "Serwer wysłał niemal pustą stronę, a skrypty JavaScript wygenerowały tekst w przeglądarce. Roboty, które nie uruchamiają JavaScriptu, mogą zobaczyć niewiele treści."
+  },
+  "verdictMeaningHybrid": {
+    "message": "Serwer wysłał główny tekst, a JavaScript przejmuje dalszą obsługę lub dodaje niektóre części w przeglądarce."
+  },
+  "verdictMeaningLikelySsr": {
+    "message": "Większość sygnałów wskazuje, że serwer wysłał tekst tej strony w postaci gotowej do odczytu, a JavaScript przejął dalszą obsługę."
+  },
+  "verdictMeaningLikelyCsr": {
+    "message": "Większość sygnałów wskazuje, że JavaScript wygenerował większość tekstu tej strony w przeglądarce."
   }
 }

@@ -594,6 +594,36 @@ describe("renderVerdict", () => {
     expect(dial.getAttribute("aria-describedby")).toBeNull();
   });
 
+  it.each([
+    [
+      "Server-Side Rendered (SSR)",
+      "The server sent this page's text ready to read. Visitors and search engines see it before any JavaScript runs.",
+    ],
+    [
+      "Client-Side Rendered (CSR)",
+      "The server sent a mostly empty page and JavaScript built the text in the browser. Crawlers that don't run JavaScript may see little content.",
+    ],
+    [
+      "Hybrid/Islands Architecture",
+      "The server sent the main text, and JavaScript takes over or adds some parts in the browser.",
+    ],
+    [
+      "Likely SSR with Hydration",
+      "Most signals suggest the server sent this page's text ready to read, with JavaScript taking over afterwards.",
+    ],
+    [
+      "Likely CSR/SPA",
+      "Most signals suggest JavaScript built most of this page's text in the browser.",
+    ],
+  ])("explains %s immediately after the verdict label", (renderType, text) => {
+    const node = renderVerdict(result({ renderType }));
+    const label = node.querySelector(".verdict-label");
+    const meaning = node.querySelector(".verdict-meaning");
+
+    expect(meaning.textContent).toBe(text);
+    expect(label.nextElementSibling).toBe(meaning);
+  });
+
   it("shows the qualitative confidence level with an accessible label and styling data", () => {
     const node = renderVerdict(result({ confidence: 75, confidenceLevel: "medium" }));
     const dial = node.querySelector(".dial");
@@ -667,6 +697,7 @@ describe("renderVerdict", () => {
     expect(node.dataset.kind).toBe("unknown");
     expect(node.querySelector(".verdict-kind").textContent).toBe("?");
     expect(node.querySelector(".verdict-label").textContent).toBe("Cannot assess");
+    expect(node.querySelector(".verdict-meaning")).toBeNull();
     expect(node.querySelector(".verdict-reason").textContent).toContain(
       "bot challenge page",
     );

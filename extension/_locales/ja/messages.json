@@ -289,5 +289,20 @@
   },
   "ratePromptDismiss": {
     "message": "今はしない"
+  },
+  "verdictMeaningSsr": {
+    "message": "サーバーはこのページのテキストを、すぐ読める状態で送信しました。訪問者や検索エンジンは、JavaScriptが実行される前にその内容を見ることができます。"
+  },
+  "verdictMeaningCsr": {
+    "message": "サーバーはほぼ空のページを送信し、JavaScriptがブラウザー内でテキストを生成しました。JavaScriptを実行しないクローラーには、ほとんど内容が表示されない場合があります。"
+  },
+  "verdictMeaningHybrid": {
+    "message": "サーバーは主なテキストを送り、JavaScriptがブラウザーで処理を引き継ぐか、一部を追加します。"
+  },
+  "verdictMeaningLikelySsr": {
+    "message": "多くのシグナルは、サーバーがこのページのテキストをすぐ読める状態で送り、その後JavaScriptが引き継いだことを示唆しています。"
+  },
+  "verdictMeaningLikelyCsr": {
+    "message": "多くのシグナルは、JavaScriptがこのページのテキストの大部分をブラウザーで生成したことを示唆しています。"
   }
 }

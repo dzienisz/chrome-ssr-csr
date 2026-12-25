@@ -289,5 +289,20 @@
   },
   "ratePromptDismiss": {
     "message": "나중에"
+  },
+  "verdictMeaningSsr": {
+    "message": "서버가 이 페이지의 텍스트를 바로 읽을 수 있는 상태로 보냈습니다. 방문자와 검색 엔진은 JavaScript가 실행되기 전에 이 내용을 볼 수 있습니다."
+  },
+  "verdictMeaningCsr": {
+    "message": "서버는 거의 빈 페이지를 보냈고 JavaScript가 브라우저에서 텍스트를 만들었습니다. JavaScript를 실행하지 않는 크롤러는 콘텐츠를 거의 보지 못할 수 있습니다."
+  },
+  "verdictMeaningHybrid": {
+    "message": "서버가 주요 텍스트를 보냈고, JavaScript가 브라우저에서 이어받아 처리하거나 일부를 추가합니다."
+  },
+  "verdictMeaningLikelySsr": {
+    "message": "대부분의 신호는 서버가 이 페이지의 텍스트를 바로 읽을 수 있는 상태로 보낸 뒤 JavaScript가 이어받았음을 시사합니다."
+  },
+  "verdictMeaningLikelyCsr": {
+    "message": "대부분의 신호는 JavaScript가 브라우저에서 이 페이지 텍스트의 대부분을 만들었음을 시사합니다."
   }
 }
