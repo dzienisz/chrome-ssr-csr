@@ -1,6 +1,6 @@
 (function (root) {
   const API_URL = "https://api.typesafe.ai/v1/systemone";
-  const MODEL = "jev-latest";
+  const MODEL = "jev-1.16.0";
   const EXCERPT_CHARS = 12000;
 
   function excerpt(text, max = EXCERPT_CHARS) {
